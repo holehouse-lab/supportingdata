@@ -1,0 +1,17 @@
+# simulation trajectories are gitignored but present in the Zenodo repo.
+# (anchored, so the small data/ directory inside each figure is kept)
+/data/*
+!/data/README.md
+
+# submitted manuscript PDFs
+/manuscript/
+
+# scratch
+/tmp/
+
+# Python / Jupyter / OS cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.DS_Store
