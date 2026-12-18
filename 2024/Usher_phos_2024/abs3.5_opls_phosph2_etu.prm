@@ -194,7 +194,7 @@ contact          27   27   3.498
 contact          28   28   2.12
 contact          29   29   3.00
 contact          30   30   3.60
-contact          31   31   0.00   # added this based on martin's params for "off" proton
+#contact          31   31   0.00   # added this based on martin's params for "off" proton
 
       ####################################
       ##                                ##
@@ -232,7 +232,7 @@ interact         27   27   0.01
 interact         28   28   0.0025
 interact         29   29   0.2
 interact         30   30   0.3
-interact         31   31   0.025  # martin's "off" proton
+#interact         31   31   0.025  # martin's "off" proton
 
 
       ########################################
